@@ -37,9 +37,6 @@ dotfiles:
   f_gitconfig:
     src: gitconfig
     dst: ~/.gitconfig
-  f_init.el:
-    src: emacs.d/init.el
-    dst: ~/.emacs.d/init.el
   f_minttyrc:
     src: minttyrc
     dst: ~/.minttyrc
@@ -66,7 +63,6 @@ profiles:
     - f_dir_colors
     - f_emacs_aliases
     - f_gitconfig
-    - f_init.el
     - f_tmux.conf
     - f_xresources
   zoidberg:
@@ -82,7 +78,6 @@ profiles:
     - f_dir_colors
     - f_emacs_aliases
     - f_gitconfig
-    - f_init.el
     - f_tmux.conf
     - f_xresources
     - f_c5.sh
@@ -98,7 +93,6 @@ profiles:
     - f_dir_colors
     - f_emacs_aliases
     - f_gitconfig
-    - f_init.el
     - f_tmux.conf
     - f_xresources
   bender:
@@ -113,7 +107,6 @@ profiles:
     - f_dir_colors
     - f_emacs_aliases
     - f_gitconfig
-    - f_init.el
     - f_tmux.conf
     - f_xresources
   cygwin:
@@ -128,7 +121,6 @@ profiles:
     - f_dir_colors
     - f_emacs_aliases
     - f_gitconfig
-    - f_init.el
     - f_minttyrc
     - f_tmux.conf
     - f_xresources

@@ -99,6 +99,23 @@ unset key_2
 unset key_3
 
 #=============================================================================
+# Add ~/.local/bin to $PATH for Claude Code
+#
+# NOTE: This must live here in .bashrc and NOT in .bash_profile.  Windows
+# Terminal and wsl.exe start bash as an interactive NON-login shell, which
+# reads .bashrc only -- so a PATH set in .bash_profile never runs there and
+# "claude" comes back as "command not found".
+#
+# The case guard keeps this idempotent, since .bash_profile sources .bashrc
+# and then builds $PATH again.
+#=============================================================================
+case ":${PATH}:" in
+  *":${HOME}/.local/bin:"*) ;;
+  *) PATH="${HOME}/.local/bin:${PATH}" ;;
+esac
+export PATH
+
+#=============================================================================
 # Claude code access token (date: 9/23/26)
 #=============================================================================
 if [[ -r "$HOME/.claude_code_token" ]]; then
